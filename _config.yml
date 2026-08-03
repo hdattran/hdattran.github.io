@@ -26,7 +26,7 @@ author:
   name             : "Assistant Professor"
   pronouns         : # example: "she/her"  
   bio              : "Virginia Tech 🍗<br>School of Communication"
-  location         : "Blacksburg, VA 24061, USA"
+  location         : # "Blacksburg, VA 24061, USA"
   employer         : # Employer
   uri              : # URL
   email            : "thdat285@gmail.com"
